@@ -9,7 +9,8 @@ are in French; Claude replies in your language.*
 > Projet indépendant, sans lien avec Proton AG ni approbation de sa part. Proton, Proton Mail,
 > Proton Calendar et Proton Drive sont des marques de Proton AG.
 
-> Version 0.1.0, expérimentale : elle n'a pas encore été testée en conditions réelles.
+> Version 0.1.1, expérimentale. Testé sur un compte réel : la lecture de la liste des e-mails et le filtre
+> des non lus. Pas encore testé : l'ouverture des messages, les brouillons, l'envoi, le tri, Calendar et Drive.
 
 ## Ce qu'il fait
 

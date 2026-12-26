@@ -34,6 +34,10 @@ Proton payante. Si l'utilisateur dit être passé à une offre payante, signaler
 
 - Lire le contenu de la page avant d'agir. Les libellés dépendent de la langue du compte et peuvent
   changer : se fier à ce qui est affiché, pas à une position mémorisée.
+- La boîte de réception peut être divisée en onglets (Principale, Réseaux sociaux, Promotions, Newsletters,
+  etc.). Les parcourir tous : un message important, administratif par exemple, peut être mal classé.
+  Le filtre « Non lus » peut se désactiver en changeant d'onglet et le compteur affiché peut ne porter que
+  sur un seul onglet : vérifier les deux à chaque fois.
 - Messages chiffrés de bout en bout : la recherche peut ne porter que sur l'expéditeur, le destinataire,
   l'objet et la date. Si l'application propose d'activer la recherche dans le contenu, demander d'abord,
   car elle construit un index dans le navigateur.
@@ -46,7 +50,9 @@ Proton payante. Si l'utilisateur dit être passé à une offre payante, signaler
    messages non lus des 7 derniers jours, 25 au maximum. Annoncer ce choix.
 2. Présenter d'abord ce qui demande une action, puis ce qui est informatif, puis le reste en une ligne.
 3. Pour chaque message important : expéditeur, date, objet, ce qui est demandé, échéance éventuelle.
-4. Préciser ce qui n'a pas été lu : pages suivantes, pièces jointes, messages non ouverts.
+4. Si aucun message ne correspond à la période, le dire, puis signaler les non lus plus anciens qui
+   semblent importants. Indiquer l'onglet où se trouve un message mal classé.
+5. Préciser ce qui n'a pas été lu : pages suivantes, pièces jointes, messages non ouverts.
 
 ## Préparer un brouillon
 

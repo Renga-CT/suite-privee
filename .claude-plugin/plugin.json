@@ -1,6 +1,6 @@
 {
   "name": "suite-privee",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Utiliser Proton Mail, Proton Calendar et Proton Drive avec Claude, y compris avec un compte gratuit. Projet indépendant, non affilié à Proton AG.",
   "author": {
     "name": "Renga CT"
