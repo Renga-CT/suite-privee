@@ -1,0 +1,14 @@
+{
+  "name": "suite-privee",
+  "description": "Plug-in Claude pour Proton Mail, Calendar et Drive. Projet indépendant, non affilié à Proton AG.",
+  "owner": {
+    "name": "Renga CT"
+  },
+  "plugins": [
+    {
+      "name": "suite-privee",
+      "source": "./",
+      "description": "Utiliser Proton Mail, Proton Calendar et Proton Drive avec Claude, y compris avec un compte gratuit."
+    }
+  ]
+}
